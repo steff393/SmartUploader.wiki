@@ -3,7 +3,7 @@ Getestet wurde Smartuploader mit einem "ESP32 Dev Kit C V4 NodeMCU".
 Es sollte aber auch jeder andere ESP32 (mit 4MB Flash) funktionieren.  
 
 ## Flashen
-Die .bin-Datei aus dem Release kann mit dem [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher) auf den ESP32 geflasht werden.  
+Die .bin-Datei aus dem Release kann mit dem [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher) einfach per USB auf den ESP32 geflasht werden.  
 #### Einstellungen   
 NodeMCU firmware: smartupl_firmware_complete.bin  
 Baud rate: z.B. 460800  
