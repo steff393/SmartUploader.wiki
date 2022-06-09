@@ -3,6 +3,12 @@ Parameter können in der Datei cfg.json geändert werden.
 http:// ip /edit  
 ![](https://i.ibb.co/6wDWWY0/1.png)
 
+### Erstellung der Datei
+- Dateinamen "cfg.json" eingeben (im Feld mit dem '/')
+- 'Create' drücken
+- Den Inhalt der Datei eingeben (s.u.)
+- 'Save' drücken
+
 ### Übersicht der Parameter
 |Typ|Name|Beschreibung|
 |---|----|-----------|  
