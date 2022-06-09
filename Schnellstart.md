@@ -4,7 +4,7 @@ Es sollte aber auch jeder andere ESP32 (mit 4MB Flash) funktionieren.
 
 ## Flashen
 Die .bin-Datei aus dem Release kann mit dem [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher) auf den ESP32 geflasht werden.  
-#### Einstellungen:  
+#### Einstellungen   
 NodeMCU firmware: smartupl_firmware_complete.bin  
 Baud rate: z.B. 460800  
 Flash mode: Dual I/O (DIO)  
@@ -34,7 +34,7 @@ Die PIN ist per Default 0000.
 ## Parameter
 Die Parameter können über http:// ip /edit in der Datei cfg.json angepasst werden, s. --> Konfiguration
 
-# PVoutput
+## PVoutput
 ...
 
 ## Web Interface
