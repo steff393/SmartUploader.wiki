@@ -26,4 +26,6 @@ http:// ip /edit
 Die **fett gedruckten** Parameter sind zwingend erforderlich, z.B.  
 `{"cfgInvAddressX":"00:80:25:xx:yy:zz", "cfgPassCodeX":"0000"}`  
   
+cfgPassCodeX muss 12 Stellen lang sein, mit Nullen aufgefüllt.  
+
 Änderungen wirken sich erst **nach einem Reset** aus.
